@@ -34,7 +34,7 @@ PASSWORT = os.environ["GMAIL_APP_PASSWORT"]
 EMPFAENGER = os.environ["EMPFAENGER"]
 
 # Auf True setzen, um ausserhalb der Börsenzeit zu testen (danach wieder False!)
-MANUELL = False
+MANUELL = True
 
 
 def boerse_offen():
